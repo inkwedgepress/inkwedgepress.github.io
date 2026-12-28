@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?v=401a3ac0">
+<link rel="stylesheet" href="/assets/site.css?v=76886fe3">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Learn Naskh", "url": "https://inkwedgepress.github.io/books/learn-naskh/", "image": "https://inkwedgepress.github.io/assets/covers/naskh-480.webp", "numberOfPages": 71, "inLanguage": ["ar", "en"], "description": "A graded Arabic handwriting workbook: the 28 letters in all their forms, then real words and short sentences to trace and copy.", "sameAs": ["https://www.amazon.com/dp/B0HWBYTSJ9"], "bookFormat": ["https://schema.org/Paperback"]}</script>
 </head>
 <body>
@@ -71,11 +71,18 @@
     <dt>Format</dt><dd>Paperback</dd>
    </dl>
    <div class="buy">
-    <p class="price">List price on Amazon.com: <b dir="ltr">$11.99</b></p>
-    <div class="btns">
-<a class="btn" href="https://www.amazon.com/dp/B0HWBYTSJ9" rel="noopener" aria-label="Paperback on Amazon, Learn Naskh (opens amazon.com)">Paperback on Amazon <span class="arr" aria-hidden="true"></span></a>
+    <div class="pick" hidden>
+ <label for="iw-c-book">Your country</label>
+ <select id="iw-c-book" class="iw-country" aria-describedby="iw-c-book-h"></select>
+ <span class="small" id="iw-c-book-h">Prices and buy buttons follow the Amazon store for this country.</span>
 </div>
-    <p class="small">Prices can differ in other Amazon stores and can change; the Amazon page shows the current price. Links go to amazon.com. In another country, search the title in your own Amazon store.</p>
+    
+<p class="price" data-role="price" data-asin="B0HWBYTSJ9" data-fmt="paperback" data-f="">List price on Amazon.com: <b dir="ltr">$11.99</b></p>
+    <div class="btns">
+<a class="btn" href="https://www.amazon.com/dp/B0HWBYTSJ9" rel="noopener" data-role="buy" data-asin="B0HWBYTSJ9" data-fmt="paperback" data-label="Paperback on Amazon, Learn Naskh" aria-label="Paperback on Amazon, Learn Naskh (opens amazon.com)">Paperback on Amazon <span class="arr" aria-hidden="true"></span></a>
+</div>
+<p class="far" data-role="note" data-asin="B0HWBYTSJ9" data-fmt="paperback" hidden></p>
+    <p class="small">List prices come from our publisher account and can change. Amazon shows the final price, tax and delivery cost before you pay. Buy buttons open the Amazon store for the country you choose. Orders, delivery and returns are handled by Amazon.</p>
    </div>
   </div>
  </article>
@@ -127,9 +134,11 @@
    <li><a href="/privacy/">Privacy</a></li>
    <li><a href="/contact/">Contact</a></li>
   </ul>
-  <p style="margin:0">Links go to amazon.com. In another country, search the title in your own Amazon store.</p>
+  <p style="margin:0">Buy buttons open the Amazon store for the country you choose. Orders, delivery and returns are handled by Amazon.</p>
   <p style="margin:0">© 2026 INKWEDGE PRESS</p>
  </div>
 </footer>
+<script type="application/json" id="iw-t">{"far_ebook": "The Kindle edition is not sold in a local Amazon store for {c}. The button opens {s}; Amazon decides from your account country which Kindle store you can buy from.", "far_paperback": "This paperback is not sold in a local Amazon store for {c}. The button opens {s}; Amazon shows at checkout whether it delivers to you, and the final price.", "line": "List price on {s}: {p}", "line_fmt": "{f}, list price on {s}: {p}", "no_price": "Price shown on {s}", "opens": "opens {s}", "other": "Other country"}</script>
+<script src="/assets/store.js?v=6941602c" defer></script>
 </body>
 </html>

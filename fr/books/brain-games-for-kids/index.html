@@ -28,7 +28,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?v=401a3ac0">
+<link rel="stylesheet" href="/assets/site.css?v=76886fe3">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Brain Games for Kids", "url": "https://inkwedgepress.github.io/fr/books/brain-games-for-kids/", "image": "https://inkwedgepress.github.io/assets/covers/brain-480.webp", "numberOfPages": 96, "inLanguage": ["en"], "description": "84 pages of puzzles in three levels (mazes, spot the difference, dot-to-dot, sudoku, word searches and more), with every answer at the back.", "sameAs": ["https://www.amazon.com/dp/B0HXSVLT82"], "bookFormat": ["https://schema.org/Paperback"]}</script>
 </head>
 <body>
@@ -70,11 +70,18 @@
     <dt>Édition</dt><dd>Broché</dd>
    </dl>
    <div class="buy">
-    <p class="price">Prix catalogue sur Amazon.com : <b dir="ltr">$9.99</b></p>
-    <div class="btns">
-<a class="btn" href="https://www.amazon.com/dp/B0HXSVLT82" rel="noopener" aria-label="Broché sur Amazon, Brain Games for Kids (ouvre amazon.com)">Broché sur Amazon <span class="arr" aria-hidden="true"></span></a>
+    <div class="pick" hidden>
+ <label for="iw-c-book">Votre pays</label>
+ <select id="iw-c-book" class="iw-country" aria-describedby="iw-c-book-h"></select>
+ <span class="small" id="iw-c-book-h">Les prix et les boutons d&#39;achat suivent la boutique Amazon de ce pays.</span>
 </div>
-    <p class="small">Les prix peuvent différer dans les autres boutiques Amazon et changer ; la page Amazon affiche le prix actuel. Les liens mènent à amazon.com. Ailleurs, cherchez le titre dans votre boutique Amazon.</p>
+    
+<p class="price" data-role="price" data-asin="B0HXSVLT82" data-fmt="paperback" data-f="">Prix catalogue sur Amazon.com : <b dir="ltr">$9.99</b></p>
+    <div class="btns">
+<a class="btn" href="https://www.amazon.com/dp/B0HXSVLT82" rel="noopener" data-role="buy" data-asin="B0HXSVLT82" data-fmt="paperback" data-label="Broché sur Amazon, Brain Games for Kids" aria-label="Broché sur Amazon, Brain Games for Kids (ouvre amazon.com)">Broché sur Amazon <span class="arr" aria-hidden="true"></span></a>
+</div>
+<p class="far" data-role="note" data-asin="B0HXSVLT82" data-fmt="paperback" hidden></p>
+    <p class="small">Les prix catalogue viennent de notre compte d&#39;éditeur et peuvent changer. Amazon affiche le prix final, les taxes et les frais de livraison avant le paiement. Les boutons d&#39;achat ouvrent la boutique Amazon du pays choisi. Commandes, livraison et retours sont gérés par Amazon.</p>
    </div>
   </div>
  </article>
@@ -124,9 +131,11 @@
    <li><a href="/fr/privacy/">Confidentialité</a></li>
    <li><a href="/fr/contact/">Contact</a></li>
   </ul>
-  <p style="margin:0">Les liens mènent à amazon.com. Ailleurs, cherchez le titre dans votre boutique Amazon.</p>
+  <p style="margin:0">Les boutons d&#39;achat ouvrent la boutique Amazon du pays choisi. Commandes, livraison et retours sont gérés par Amazon.</p>
   <p style="margin:0">© 2026 INKWEDGE PRESS</p>
  </div>
 </footer>
+<script type="application/json" id="iw-t">{"far_ebook": "L\u0027\u00e9dition Kindle n\u0027est pas vendue dans une boutique Amazon locale pour : {c}. Le bouton ouvre {s} ; Amazon d\u00e9cide selon le pays de votre compte dans quelle boutique Kindle vous pouvez acheter.", "far_paperback": "Ce livre broch\u00e9 n\u0027est pas vendu dans une boutique Amazon locale pour : {c}. Le bouton ouvre {s} ; Amazon indique au paiement s\u0027il livre chez vous, et le prix final.", "line": "Prix catalogue sur {s} : {p}", "line_fmt": "{f}, prix catalogue sur {s} : {p}", "no_price": "Prix affich\u00e9 sur {s}", "opens": "ouvre {s}", "other": "Autre pays"}</script>
+<script src="/assets/store.js?v=6941602c" defer></script>
 </body>
 </html>

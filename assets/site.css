@@ -148,3 +148,11 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.2;margin:0}
 .foot-in .row{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
 .foot-in .wm{font:400 16px var(--mark);letter-spacing:.28em;color:var(--ivory);direction:ltr}
 .foot-in ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px}
+.pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 18px;font:500 14px/1.3 var(--ui)}
+.pick[hidden]{display:none}
+.pick label{color:var(--graphite)}
+.pick select{font:500 15px/1.2 var(--ui);min-height:44px;padding:8px 36px 8px 12px;border:1px solid var(--gold);border-radius:6px;background:var(--paper);color:var(--graphite);max-width:100%}
+[dir=rtl] .pick select{padding:8px 12px 8px 36px}
+.pick .small{flex-basis:100%;margin:0;font:400 14px/1.4 var(--serif);color:var(--taupe)}
+.buy .pick{margin-bottom:10px}
+.far{margin:8px 0 0;font-size:14.5px;line-height:1.45;color:var(--oxblood);border-inline-start:3px solid var(--gold);padding-inline-start:10px}
